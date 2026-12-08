@@ -41,16 +41,23 @@ R2=39 KΩ
 
   **CIRCUIT DIAGRAM**
 
+<img width="1536" height="1088" alt="image" src="https://github.com/user-attachments/assets/318c111b-f99d-4b5a-9a9d-1f8e0ff4e4c5" />
+
 
   **MODEL GRAPH:**
 
+ <img width="1536" height="1203" alt="image" src="https://github.com/user-attachments/assets/f0dcc0c5-372e-4a0c-ace9-fe263b562d89" />
+ GRAPH
+ <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/881a113e-9747-4ad4-b496-e16b4ce341da" />
+
 
   **TABULATION:**
- 
-
-**MODEL CALCULATION:**
+  <img width="1536" height="817" alt="image" src="https://github.com/user-attachments/assets/0fc1c5f3-09ed-4e68-95c9-7d3e2fd7c036" />
 
 
+<img width="720" height="946" alt="image" src="https://github.com/user-attachments/assets/224698c3-62c3-458e-8948-d9f90a052b99" />
+
+<img width="720" height="1304" alt="image" src="https://github.com/user-attachments/assets/7ee572ca-e391-4f31-a8e3-e12233f78b50" />
 
 **RESULT:**
 Thus a Schmitt trigger is designed and tested using op-amp IC 741.
